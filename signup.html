@@ -1,0 +1,73 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Slider Test</title>
+  <style>
+    .sec5 {
+      padding: 30px 0;
+    }
+
+    .sec5 .slider-container {
+      position: relative;
+      width: 100%;
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .sec5 .slider {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transition: transform 1s ease-in-out;
+    }
+
+    .sec5 .slide {
+      min-width: 100%;
+      height: 100%;
+    }
+
+    .sec5 .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="sec5">
+      <div class="slider-container">
+        <div class="slider">
+          <div class="slide">
+            <img
+              src="imgs/mountain-landscape-2031539_1280.jpg"
+              alt="Image 1"
+            />
+          </div>
+          <div class="slide">
+            <img src="imgs/boat-4899802_1280.jpg" alt="Image 2" />
+          </div>
+          <div class="slide">
+            <img src="imgs/river-1589616_1280.jpg" alt="Image 3" />
+          </div>
+        </div>
+      </div>
+    </section>
+<script>
+  const slider = document.querySelector(".slider");
+  const slides = document.querySelectorAll(".slide");
+  let currentIndex = 0;
+
+  function showNextSlide() {
+    currentIndex = (currentIndex + 1) % slides.length;
+    slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+  }
+
+  setInterval(showNextSlide, 3000); // كل 3 ثواني
+</script>
+
+</body>
+</html> -->
